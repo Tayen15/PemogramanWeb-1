@@ -4,9 +4,10 @@ Welcome to the project documentation. Below you'll find a list of all available 
 
 
 
+
 ## 📄 Available Routes
 
-*Last updated: Sat, 11:36 28-12-2024 WIB*
+*Last updated: Sat, 10:12 04-01-2025 WIB*
 
 Browse through our available pages:
 
@@ -46,6 +47,7 @@ Browse through our available pages:
 ### 📃 Pertemuan14/pages
 
 - [📄 About](https://tayen15.github.io/PemogramanWeb-1/Pertemuan14/pages/about)
+- [📄 Test](https://tayen15.github.io/PemogramanWeb-1/Pertemuan14/pages/test)
 
 ### 📁 Pertemuan2
 
@@ -119,6 +121,6 @@ Browse through our available pages:
 
 ---
 
-📊 **Stats**: 40 page(s) in 22 folder(s)
+📊 **Stats**: 41 page(s) in 22 folder(s)
 
 💡 *Routes are automatically updated when pages are added or removed.*
